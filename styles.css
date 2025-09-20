@@ -1,0 +1,503 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif; /* clean modern base font */
+  color: #222;
+  background-color: #fdfdfd;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: linear-gradient(135deg, #ff6f91, #87ceeb); /* rose pink to sky blue */
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo Circle */
+.logo-circle {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.6rem;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.2);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Navigation Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffe;
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+  /* Blended paint dripple effect */
+  background: 
+    radial-gradient(circle at 20% 20%, rgba(255,111,145,0.6), transparent 40%),
+    radial-gradient(circle at 80% 30%, rgba(135,206,235,0.6), transparent 50%),
+    radial-gradient(circle at 50% 70%, rgba(255,111,145,0.4), transparent 60%),
+    radial-gradient(circle at 70% 80%, rgba(135,206,235,0.4), transparent 50%);
+  background-blend-mode: screen;
+}
+
+/* Hero Section Text */
+.hero-section h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+.hero-section p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.4rem;
+  margin-bottom: 25px;
+  color: #fff;
+}
+
+/* Button Styling */
+.btn {
+  text-decoration: none;
+  background-color: rgba(255,255,255,0.85);
+  color: #222;
+  padding: 12px 25px;
+  border-radius: 15px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: rgba(255,255,255,1);
+}
+
+/* Optional Image Styling */
+.hero-image {
+  margin-top: 25px;
+  max-width: 250px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-section p {
+    font-size: 1.1rem;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* ----------About Me Section ------------- */
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 40px auto;
+  max-width: 1000px;
+}
+
+.about-box {
+  flex: 1 1 400px; /* text box width */
+  background-color: #ffe6f0; /* soft rose pink */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.about-box h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ff6f91;
+}
+
+.about-box p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.about-image {
+  flex: 1 1 300px; /* image width */
+  display: flex;
+  justify-content: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+/* -----------------Education section---------------------*/
+/* Navigation Bar */
+.navbar {
+  background: linear-gradient(135deg, #ff6f91, #87ceeb);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-circle {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.8rem;
+  color: #fff;
+  background-color: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 50%;
+  text-align: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffe;
+}
+
+/* Container for each school + image */
+
+/* Page-level wrapper for sections */
+.section-container {
+  width: 100%;
+  padding: 30px 60px;   /* page padding left/right */
+  box-sizing: border-box;
+  margin: 0 auto 40px;
+}
+
+.edu-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+/* The rectangular text box — expands to fill remaining width */
+.edu-box {
+  flex: 1 1 auto;           /* expands to fill available space */
+  padding: 36px;
+  border-radius: 12px;      /* subtle curve */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  background-clip: padding-box;
+}
+
+/* Heading + paragraph sizing inside the box */
+.edu-box h3 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #ff6f91;
+}
+
+.edu-box p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: #333;
+}
+
+/* Fixed-width image column so the text box always expands to fill the page */
+.section-image {
+  flex: 0 0 280px;          /* fixed column width for image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Keep image from being stretched — stays beside the box and not enlarged */
+.section-image img {
+  width: 100%;
+  max-width: 280px;         /* control image visual size */
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  object-fit: cover;
+}
+
+/* Medium screens: slightly reduce image column and padding */
+@media (max-width: 1100px) {
+  .section-container { padding: 24px 30px; }
+  .section-image { flex: 0 0 220px; }
+  .section-image img { max-width: 220px; }
+  .edu-box { padding: 28px; }
+  .edu-box h3 { font-size: 1.8rem; }
+  .edu-box p { font-size: 1.12rem; }
+}
+
+/* Small screens: stack vertically (image above or below) */
+@media (max-width: 768px) {
+  .edu-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .section-image {
+    flex: 0 0 auto;
+    width: 70%;
+    max-width: 420px;
+  }
+  .section-image img { max-width: 100%; }
+  .edu-box {
+    width: 100%;
+    padding: 22px;
+  }
+}
+/* --------------Skills section ---------------*/
+.section-box-wide {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+}
+
+.content-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.text-side {
+  flex: 1;
+  padding: 25px;
+  border-radius: 15px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.section-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-image img {
+  max-width: 90%;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ---------- Projects Section  ---------- */
+
+.section-container {
+  width: 100%;
+  padding: 30px 60px;
+  margin: 0 auto 40px;
+  box-sizing: border-box;
+}
+
+.content-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.text-side {
+  flex: 1;
+  padding: 36px;
+  border-radius: 12px;
+  font-size: 18px;
+  line-height: 1.6;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.text-side h3 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #ff6f91; /* soft rose pink */
+}
+
+.text-side p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.15rem;
+  color: #333;
+}
+
+.section-image {
+  flex: 0 0 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-image img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  object-fit: cover;
+}
+/* Medium screens */
+@media (max-width: 1100px) {
+  .section-container { padding: 24px 30px; }
+  .section-image { flex: 0 0 220px; }
+  .section-image img { max-width: 220px; }
+  .text-side { padding: 28px; }
+  .text-side h3 { font-size: 1.8rem; }
+  .text-side p { font-size: 1.12rem; }
+}
+
+/* Small screens: stack vertically */
+@media (max-width: 768px) {
+  .content-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .section-image {
+    flex: 0 0 auto;
+    width: 70%;
+    max-width: 420px;
+  }
+  .section-image img { max-width: 100%; }
+  .text-side { width: 100%; padding: 22px; }
+}
+
+/* ---------- Contact Section ---------- */
+
+.contact-section .content-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.contact-section .text-side {
+  flex: 1;
+  padding: 36px;
+  border-radius: 12px;
+  font-size: 18px;
+  line-height: 1.6;
+  background-color: #fff0e6; /* soft peach */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.contact-section .text-side h3 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #ff6f91; /* soft rose pink to match palette */
+}
+
+.contact-section .text-side p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 1.15rem;
+  color: #333;
+}
+
+.contact-section .section-image {
+  flex: 0 0 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-section .section-image img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  object-fit: cover;
+}
+
+/* Medium screens */
+@media (max-width: 1100px) {
+  .contact-section .section-image { flex: 0 0 220px; }
+  .contact-section .section-image img { max-width: 220px; }
+  .contact-section .text-side { padding: 28px; }
+  .contact-section .text-side h3 { font-size: 1.8rem; }
+  .contact-section .text-side p { font-size: 1.12rem; }
+}
+
+/* Small screens: stack vertically */
+@media (max-width: 768px) {
+  .contact-section .content-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contact-section .section-image {
+    flex: 0 0 auto;
+    width: 70%;
+    max-width: 420px;
+  }
+  .contact-section .section-image img { max-width: 100%; }
+  .contact-section .text-side { width: 100%; padding: 22px; }
+}
